@@ -1,0 +1,33 @@
+### Title (30)
+FoodLog BYOK
+
+### Short description (80)
+Kalorien-Tracker: KI mit eigenem Key (BYOK), ohne Konto, Open Source
+
+### Full description (4000)
+FoodLog BYOK ist ein Kalorien- und Nährwert-Tracker ohne Konto, ohne Werbung und ohne Abo. Deine Daten bleiben auf deinem Gerät.
+
+BYOK = BRING YOUR OWN KEY
+Die KI-Funktionen (Mahlzeit per Text oder Foto schätzen, Fragen zu deinem Tag) laufen mit deinem eigenen OpenRouter-API-Key. Du wählst das Modell und zahlst nur, was du verbrauchst, direkt an OpenRouter. Kein Key? Dann nutzt du die App ganz normal ohne KI oder schaltest die KI ganz ab.
+
+FUNKTIONEN
+• Mahlzeiten per Text oder Foto schätzen lassen (mit eigenem Key)
+• Barcode-Scanner und Produktsuche (Open Food Facts, BLS, Schweizer Nährwertdatenbank)
+• Häufiges und Favoriten mit einem Tippen eintragen
+• Tagesziele als Profile, mit Wochenplan
+• Verlauf und Statistiken
+• Health Connect: Mahlzeiten exportieren, Verbrauch einbeziehen, oder ganz abschalten
+• Nährstoffe wie Ballaststoffe einzeln ausblenden
+• Dunkles Design, Material You, 11 Sprachen
+
+DATENSCHUTZ
+Kein FoodLog-Server, keine Analyse- oder Werbe-SDKs von uns. Nur wenn du es auslöst, gehen Daten raus: an OpenRouter bei KI-Funktionen, an Open Food Facts bei Suche und Barcode.
+
+OPEN SOURCE UND VIBECODED
+Die App ist Open Source (GPL-3.0): https://github.com/moxbro/FoodLog-BYOK
+Sie ist vibecoded, also gemeinsam mit einer KI programmiert, und gut getestet: über 100 automatische Tests und tägliche Nutzung.
+
+Die Werte sind Schätzungen und keine medizinische Beratung.
+
+### Release notes (500)
+Erste Version.

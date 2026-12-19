@@ -1,0 +1,4 @@
+# Baseline profile: tells Android to compile the app's own code ahead of time, which speeds up the first start and the
+# first screens. Wildcards cover the whole app package; libraries bring their own profiles.
+HSPLde/mox/foodlog/**;->**(**)**
+Lde/mox/foodlog/**;

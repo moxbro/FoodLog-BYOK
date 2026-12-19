@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FoodLog BYOK</string>
+    <string name="privacy_text">FoodLog conserve tout sur votre appareil : vos repas, objectifs et photos sont stockés localement et ne sont envoyés à aucun serveur FoodLog.\n\nLorsque vous analysez un repas, la description et la photo sont envoyées à OpenRouter et au modèle d’IA que vous avez choisi, avec votre propre clé API. Leurs conditions de confidentialité s’appliquent à ces données.\n\nSi vous activez Health Connect, les repas enregistrés sont écrits dans Health Connect sous forme d’enregistrements nutritionnels et, si vous l’autorisez, vos calories dépensées sont lues pour les afficher à côté de votre objectif. Vous pouvez révoquer l’accès à tout moment dans Health Connect.\n\nVotre clé API est stockée chiffrée sur cet appareil et n’est envoyée qu’à l’adresse d’API que vous avez configurée.</string>
+    <string name="report_answer">Signaler la réponse</string>
+    <string name="report_send">Continuer</string>
+    <string name="report_text_mail">Votre application e-mail s’ouvre avec la réponse. Vérifiez-la avant l’envoi.</string>
+    <string name="report_text_issue">Un ticket public s’ouvre sur GitHub avec la réponse. Supprimez toute information personnelle avant de l’envoyer.</string>
+</resources>

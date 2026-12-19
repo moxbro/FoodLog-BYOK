@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FoodLog BYOK</string>
+    <string name="privacy_text">FoodLog 将所有内容保存在你的设备上：你的餐食、目标和照片都存储在本地，不会发送到任何 FoodLog 服务器。\n\n当你分析一餐时，描述和照片会使用你自己的 API 密钥发送给 OpenRouter 以及你所选的 AI 模型。这些数据适用它们的隐私条款。\n\n如果你启用 Health Connect，已保存的餐食会作为营养记录写入 Health Connect；在你允许的情况下，还会读取你消耗的热量，以便与目标一起显示。你可以随时在 Health Connect 中撤销权限。\n\n你的 API 密钥会加密存储在此设备上，并且只会发送到你配置的 API 地址。</string>
+    <string name="report_answer">举报回答</string>
+    <string name="report_send">继续</string>
+    <string name="report_text_mail">将打开邮件应用并填入该回答。发送前请检查。</string>
+    <string name="report_text_issue">将在 GitHub 上打开一个公开议题并填入该回答。提交前请删除个人信息。</string>
+</resources>

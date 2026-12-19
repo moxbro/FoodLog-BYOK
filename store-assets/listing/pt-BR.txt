@@ -1,0 +1,33 @@
+### Title (30)
+FoodLog BYOK
+
+### Short description (80)
+Contador de calorias: IA com sua chave (BYOK), sem conta, código aberto
+
+### Full description (4000)
+O FoodLog BYOK acompanha calorias e nutrientes sem conta, sem anúncios e sem assinatura. Seus dados ficam no seu aparelho.
+
+BYOK = TRAGA SUA PRÓPRIA CHAVE
+Os recursos de IA (estimar uma refeição por texto ou foto, perguntar sobre o seu dia) usam a sua própria chave de API do OpenRouter. Você escolhe o modelo e paga só o que usar, direto ao OpenRouter. Sem chave? Use o app sem IA ou desligue a IA.
+
+RECURSOS
+• Estimativa de refeições por texto ou foto (com sua chave)
+• Leitor de código de barras e busca de produtos (Open Food Facts, base BLS)
+• Alimentos frequentes e favoritos com um toque
+• Metas diárias por perfis, com plano semanal
+• Histórico e estatísticas
+• Health Connect: exportar refeições, incluir o gasto, ou desligar
+• Oculte nutrientes como fibras
+• Tema escuro, Material You, 11 idiomas
+
+PRIVACIDADE
+Sem servidor do FoodLog e sem SDKs de anúncios ou análise adicionados por nós. Os dados só saem quando você aciona: para o OpenRouter na IA e para o Open Food Facts na busca.
+
+CÓDIGO ABERTO E VIBECODED
+O app é de código aberto (GPL-3.0): https://github.com/moxbro/FoodLog-BYOK
+Ele é “vibecoded”, programado junto com uma IA, e bem testado: mais de 100 testes automáticos e uso diário.
+
+Os valores são estimativas e não são orientação médica.
+
+### Release notes (500)
+Primeira versão.

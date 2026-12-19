@@ -1,0 +1,33 @@
+### Title (30)
+FoodLog BYOK
+
+### Short description (80)
+卡路里记录：自带 API 密钥使用 AI（BYOK），无需账号，开源
+
+### Full description (4000)
+FoodLog BYOK 是一款卡路里和营养记录应用，无需账号、无广告、无订阅。数据保存在你的设备上。
+
+BYOK = 自带密钥
+AI 功能（根据文字或照片估算餐食、就当天饮食提问）使用你自己的 OpenRouter API 密钥。模型由你选择，费用按用量直接付给 OpenRouter。没有密钥？可以不用 AI，或彻底关闭。
+
+功能
+• 通过文字或照片估算餐食（使用你的密钥）
+• 条形码扫描和产品搜索（Open Food Facts、BLS 数据库）
+• 常吃食物和收藏一键记录
+• 以方案设置每日目标，支持每周计划
+• 历史与统计
+• Health Connect：导出餐食、计入消耗，或完全关闭
+• 可单独隐藏营养素，如膳食纤维
+• 深色主题、Material You、11 种语言
+
+隐私
+没有 FoodLog 服务器，我们未加入广告或分析 SDK。只有在你触发时数据才会发出：AI 功能发送给 OpenRouter，搜索和条码发送给 Open Food Facts。
+
+开源与 VIBECODING
+本应用开源（GPL-3.0）：https://github.com/moxbro/FoodLog-BYOK
+它是与 AI 一起编写的（vibecoded），并经过充分测试：100 多项自动化测试和日常使用。
+
+数值为估算，不构成医疗建议。
+
+### Release notes (500)
+首个版本。

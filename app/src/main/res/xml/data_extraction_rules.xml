@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cloud backup and device transfer: meals, dishes/frequent foods (Room database), settings and a few small preference files.
+  Left out on purpose: photos, the API key and sync key (bound to this device's Android Keystore, must be entered again), sync
+  progress (a restored app simply syncs again), pending analyses and the cached model list.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="foodlog.db" />
+        <include domain="database" path="foodlog.db-wal" />
+        <include domain="file" path="datastore/settings.preferences_pb" />
+        <include domain="sharedpref" path="ask_history.xml" />
+        <include domain="sharedpref" path="frequent_removed.xml" />
+        <include domain="sharedpref" path="ui.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="foodlog.db" />
+        <include domain="database" path="foodlog.db-wal" />
+        <include domain="file" path="datastore/settings.preferences_pb" />
+        <include domain="sharedpref" path="ask_history.xml" />
+        <include domain="sharedpref" path="frequent_removed.xml" />
+        <include domain="sharedpref" path="ui.xml" />
+    </device-transfer>
+</data-extraction-rules>

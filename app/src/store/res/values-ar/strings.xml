@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FoodLog BYOK</string>
+    <string name="privacy_text">يحتفظ FoodLog بكل شيء على جهازك: تُخزَّن وجباتك وأهدافك وصورك محليًا ولا تُرسَل إلى أي خادم تابع لـ FoodLog.\n\nعند تحليل وجبة، يُرسَل الوصف والصورة إلى OpenRouter ونموذج الذكاء الاصطناعي الذي اخترته باستخدام مفتاح API الخاص بك. وتسري شروط الخصوصية الخاصة بهما على تلك البيانات.\n\nإذا فعّلت Health Connect، تُكتب الوجبات المحفوظة في Health Connect كسجلات تغذية، وتُقرأ السعرات المحروقة لديك – إذا سمحت بذلك – لعرضها بجانب هدفك. يمكنك إلغاء الإذن في أي وقت من Health Connect.\n\nيُخزَّن مفتاح API الخاص بك مشفّرًا على هذا الجهاز ولا يُرسَل إلا إلى عنوان API الذي ضبطته.</string>
+    <string name="report_answer">الإبلاغ عن الإجابة</string>
+    <string name="report_send">متابعة</string>
+    <string name="report_text_mail">سيُفتح تطبيق البريد مع الإجابة. راجعها قبل الإرسال.</string>
+    <string name="report_text_issue">ستُفتح مشكلة عامة على GitHub تتضمن الإجابة. احذف أي معلومات شخصية قبل الإرسال.</string>
+</resources>

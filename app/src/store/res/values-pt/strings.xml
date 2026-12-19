@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FoodLog BYOK</string>
+    <string name="privacy_text">O FoodLog mantém tudo no seu dispositivo: suas refeições, metas e fotos são armazenadas localmente e não são enviadas a nenhum servidor do FoodLog.\n\nQuando você analisa uma refeição, a descrição e a foto são enviadas ao OpenRouter e ao modelo de IA que você selecionou, usando sua própria chave de API. Os termos de privacidade deles se aplicam a esses dados.\n\nSe você ativar o Health Connect, as refeições salvas são gravadas no Health Connect como registros de nutrição e, se você permitir, suas calorias queimadas são lidas para exibi-las ao lado da sua meta. Você pode revogar o acesso a qualquer momento no Health Connect.\n\nSua chave de API é armazenada criptografada neste dispositivo e só é enviada ao endereço de API que você configurou.</string>
+    <string name="report_answer">Denunciar resposta</string>
+    <string name="report_send">Continuar</string>
+    <string name="report_text_mail">O seu app de e-mail abre com a resposta. Confira antes de enviar.</string>
+    <string name="report_text_issue">Abre um registro público no GitHub com a resposta. Remova dados pessoais antes de enviar.</string>
+</resources>

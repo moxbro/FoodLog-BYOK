@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FoodLog BYOK</string>
+    <!-- Public contact for reports; while empty, reports go to the issue tracker. -->
+    <string name="support_email" translatable="false"></string>
+    <string name="support_issues_url" translatable="false">https://github.com/moxbro/FoodLog-BYOK/issues/new</string>
+    <string name="privacy_text">FoodLog keeps everything on your device: your meals, goals and photos are stored locally and are not sent to any FoodLog server.\n\nWhen you analyze a meal, the description and the photo are sent to OpenRouter and the AI model you selected, using your own API key. Their privacy terms apply to that data.\n\nIf you enable Health Connect, saved meals are written to Health Connect as nutrition records, and – if you allow it – your burned calories are read to show them next to your goal. You can revoke access at any time in Health Connect.\n\nYour API key is stored encrypted on this device and only sent to the API address you configured.</string>
+    <string name="report_answer">Report answer</string>
+    <string name="report_send">Send</string>
+    <string name="report_text_mail">This opens your e-mail app with the answer filled in. Check it before sending.</string>
+    <string name="report_text_issue">This opens a public issue on GitHub with the answer filled in. Remove anything personal before you submit it.</string>
+</resources>

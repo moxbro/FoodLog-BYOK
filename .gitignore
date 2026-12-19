@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+local.properties
+build/
+captures/
+*.jks
+*.keystore
+keystore.properties
+
+# Large, re-downloadable benchmark data and private notes
+tools/bench/dataset/
+docs-private/
+*.apk
+.firebase/
+node_modules/
+signing/
