@@ -31,6 +31,9 @@ const val DEFAULT_BASE_URL = "https://openrouter.ai/api/v1"
 data class AppSettings(
     val goals: NutritionGoals = NutritionGoals(),
     val includeBurn: Boolean = false,
+    /** Second mark in the burn bar: eat [burnTargetKcal] less (negative) or more than burned. */
+    val burnTargetOn: Boolean = false,
+    val burnTargetKcal: Int = -500,
     val syncHealth: Boolean = false,
     val reviewBeforeSave: Boolean = true,
     val modelId: String = "",
@@ -52,6 +55,7 @@ data class AppSettings(
     val aiEnabled: Boolean = true,
 ) {
     /** The nutrients to show, in the user's order. */
+    val burnOffset: Int? get() = burnTargetKcal.takeIf { burnTargetOn && includeBurn }
     val shownNutrients: List<Nutrient> get() = nutrientOrder.filter { it !in hiddenNutrients }
     val effectiveModel: String get() = modelId.ifBlank { DEFAULT_MODEL_ID }
     val effectivePhotoModel: String get() = photoModelId.ifBlank { effectiveModel }
@@ -93,6 +97,8 @@ class SettingsRepository(
             // The goals of the default profile; which goals apply on a given day is GoalPlan.goalsFor.
             goals = planOf(prefs).defaultProfile()?.goals() ?: legacyGoals(prefs),
             includeBurn = (prefs[HEALTH_ENABLED] ?: true) && (prefs[INCLUDE_BURN] ?: false),
+            burnTargetOn = prefs[BURN_TARGET_ON] ?: false,
+            burnTargetKcal = prefs[BURN_TARGET] ?: -500,
             syncHealth = (prefs[HEALTH_ENABLED] ?: true) && (prefs[SYNC_HEALTH] ?: false),
             reviewBeforeSave = prefs[REVIEW_BEFORE_SAVE] ?: true,
             modelId = prefs[MODEL_ID].orEmpty(),
@@ -138,6 +144,8 @@ class SettingsRepository(
                 prefs[SYNC_HEALTH] = settings.syncHealth
             }
             prefs[HEALTH_ENABLED] = settings.healthEnabled
+            prefs[BURN_TARGET_ON] = settings.burnTargetOn
+            prefs[BURN_TARGET] = settings.burnTargetKcal
             prefs[AI_ENABLED] = settings.aiEnabled
             prefs[HIDDEN_NUTRIENTS] = Nutrient.serialize(settings.hiddenNutrients.toList())
             prefs[REVIEW_BEFORE_SAVE] = settings.reviewBeforeSave
@@ -169,6 +177,8 @@ class SettingsRepository(
         val FAT = intPreferencesKey("goal_fat")
         val FIBER = intPreferencesKey("goal_fiber")
         val INCLUDE_BURN = booleanPreferencesKey("include_burn")
+        val BURN_TARGET_ON = booleanPreferencesKey("burn_target_on")
+        val BURN_TARGET = intPreferencesKey("burn_target")
         val SYNC_HEALTH = booleanPreferencesKey("sync_health")
         val REVIEW_BEFORE_SAVE = booleanPreferencesKey("review_before_save")
         val MODEL_ID = stringPreferencesKey("model_id")

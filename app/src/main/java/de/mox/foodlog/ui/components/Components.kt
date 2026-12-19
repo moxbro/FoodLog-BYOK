@@ -221,8 +221,10 @@ fun NutrientsCard(
 
 /** The thin burn bar: filled with what was eaten, the white mark is what has been burned. Scale is the forecast, else the day total. */
 @Composable
-fun BurnTrack(eaten: Int, burned: Int, forecast: Int?, modifier: Modifier = Modifier) {
-    val scale = (forecast ?: burned).coerceAtLeast(1)
+fun BurnTrack(eaten: Int, burned: Int, forecast: Int?, modifier: Modifier = Modifier, target: Int? = null) {
+    val scale = maxOf(forecast ?: burned, target ?: 0, 1)
+    // Fixed green: the nutrient colours follow the accent, and the target has to stand apart from the burned mark.
+    val targetMark = Color(0xFF34C77B)
     val fill = MaterialTheme.nutrients.burn
     val track = MaterialTheme.nutrients.track
     val mark = MaterialTheme.colorScheme.onSurface
@@ -233,7 +235,12 @@ fun BurnTrack(eaten: Int, burned: Int, forecast: Int?, modifier: Modifier = Modi
         drawRoundRect(track, Offset(0f, top), Size(size.width, bar), round)
         val width = size.width * (eaten / scale.toFloat()).coerceAtMost(1f)
         if (width > 0f) drawRoundRect(fill, Offset(0f, top), Size(width.coerceAtLeast(bar), bar), round)
-        if (forecast != null) {
+        if (target != null) {
+            val w = 3.dp.toPx()
+            val x = (size.width * (target / scale.toFloat()) - w / 2).coerceIn(0f, size.width - w)
+            drawRoundRect(targetMark, Offset(x, 0f), Size(w, size.height), androidx.compose.ui.geometry.CornerRadius(w / 2))
+        }
+        if (forecast != null || target != null) {
             val w = 2.dp.toPx()
             val x = (size.width * (burned / scale.toFloat()) - w / 2).coerceIn(0f, size.width - w)
             drawRoundRect(mark, Offset(x, 0f), Size(w, size.height), androidx.compose.ui.geometry.CornerRadius(w / 2))
@@ -246,9 +253,10 @@ fun BurnTrack(eaten: Int, burned: Int, forecast: Int?, modifier: Modifier = Modi
  * forecast (the day total for past days) stand above the mark, without running into the label or off the card.
  */
 @Composable
-fun BurnLine(eaten: Int, burned: Int, forecast: Int?, onClick: (() -> Unit)? = null) {
-    val scale = (forecast ?: burned).coerceAtLeast(1)
-    val mark = if (forecast != null) (burned / scale.toFloat()).coerceAtMost(1f) else 1f
+fun BurnLine(eaten: Int, burned: Int, forecast: Int?, onClick: (() -> Unit)? = null, target: Int? = null) {
+    val total = (forecast ?: burned).coerceAtLeast(1)
+    val scale = maxOf(total, target ?: 0)
+    val mark = if (forecast != null || target != null) (burned / scale.toFloat()).coerceAtMost(1f) else 1f
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
     Column(
         verticalArrangement = Arrangement.spacedBy(4.dp),
@@ -266,7 +274,7 @@ fun BurnLine(eaten: Int, burned: Int, forecast: Int?, onClick: (() -> Unit)? = n
                         "${(eaten * 100f / burned.coerceAtLeast(1)).roundToInt()} %", style = MaterialTheme.typography.bodyLarge,
                         fontWeight = FontWeight.Bold, modifier = Modifier.alignByBaseline(),
                     )
-                    Text(" \u00b7 $scale", style = MaterialTheme.typography.labelMedium, color = muted, modifier = Modifier.alignByBaseline())
+                    Text(" \u00b7 $total", style = MaterialTheme.typography.labelMedium, color = muted, modifier = Modifier.alignByBaseline())
                 }
             },
         ) { measurables, constraints ->
@@ -282,7 +290,7 @@ fun BurnLine(eaten: Int, burned: Int, forecast: Int?, onClick: (() -> Unit)? = n
                 value.placeRelative(x, (height - value.height) / 2)
             }
         }
-        BurnTrack(eaten, burned, forecast)
+        BurnTrack(eaten, burned, forecast, target = target)
     }
 }
 

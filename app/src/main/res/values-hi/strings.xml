@@ -363,4 +363,11 @@
     <string name="copy_title">भोजन कॉपी करें</string>
     <string name="copy_text">कॉपी किस दिन और किस समय दर्ज की जाए?</string>
     <string name="copy_confirm">कॉपी करें</string>
+    <string name="settings_burn_target">खर्च के अनुसार लक्ष्य</string>
+    <string name="settings_burn_target_desc">खर्च पट्टी में दूसरा निशान: जितना खर्च करें उससे कम या ज़्यादा खाएँ।</string>
+    <string name="settings_burn_target_value">%1$s kcal प्रतिदिन</string>
+    <string name="settings_burn_target_need">“खर्च की गई कैलोरी शामिल करें” ज़रूरी है।</string>
+    <string name="burn_row_target">मेरे लक्ष्य तक बाकी</string>
+    <string name="burn_row_target_over">मेरे लक्ष्य से ऊपर</string>
+    <string name="burn_row_target_sub">%1$d kcal (खर्च की तुलना में %2$s)</string>
 </resources>

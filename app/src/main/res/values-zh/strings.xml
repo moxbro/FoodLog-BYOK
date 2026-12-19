@@ -361,4 +361,11 @@
     <string name="copy_title">复制餐食</string>
     <string name="copy_text">副本应记录在哪一天、什么时间？</string>
     <string name="copy_confirm">复制</string>
+    <string name="settings_burn_target">相对消耗的目标</string>
+    <string name="settings_burn_target_desc">消耗条上的第二条标记：摄入少于或多于消耗。</string>
+    <string name="settings_burn_target_value">每天 %1$s 千卡</string>
+    <string name="settings_burn_target_need">需要开启“计入消耗的卡路里”。</string>
+    <string name="burn_row_target">距我的目标还剩</string>
+    <string name="burn_row_target_over">超出我的目标</string>
+    <string name="burn_row_target_sub">%1$d 千卡（相对消耗 %2$s）</string>
 </resources>

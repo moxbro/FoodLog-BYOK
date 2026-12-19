@@ -29,6 +29,7 @@ import de.mox.foodlog.R
 import de.mox.foodlog.ui.components.BurnLine
 import de.mox.foodlog.util.BurnDay
 import de.mox.foodlog.util.BurnWeek
+import de.mox.foodlog.util.burnTarget
 import java.time.LocalDate
 import java.util.Date
 import kotlin.math.abs
@@ -52,7 +53,7 @@ private fun signed(v: Int) = (if (v > 0) "+" else if (v < 0) "\u2212" else "") +
 /** Card behind the burn bar; the web app's burnCardView() shows the same rows. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun BurnCardDialog(info: BurnInfo, eaten: Int, goal: Int, week: BurnWeek, onDismiss: () -> Unit) {
+fun BurnCardDialog(info: BurnInfo, eaten: Int, goal: Int, week: BurnWeek, offset: Int?, onDismiss: () -> Unit) {
     val isToday = info.day == LocalDate.now()
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
     // Slides up from the bottom; swiping down closes it.
@@ -69,7 +70,8 @@ fun BurnCardDialog(info: BurnInfo, eaten: Int, goal: Int, week: BurnWeek, onDism
                 }
                 IconButton(onClick = onDismiss) { Icon(Icons.Default.Close, contentDescription = stringResource(R.string.burn_close)) }
             }
-            BurnLine(eaten, info.burned, info.forecast)
+            val target = burnTarget(info.burned, info.forecast, isToday, offset)
+            BurnLine(eaten, info.burned, info.forecast, target = target)
             Text(
                 listOfNotNull(
                     "${stringResource(R.string.stat_eaten)} $eaten",
@@ -79,6 +81,13 @@ fun BurnCardDialog(info: BurnInfo, eaten: Int, goal: Int, week: BurnWeek, onDism
                 style = MaterialTheme.typography.labelMedium, color = muted,
             )
             BurnRow("\u2696\ufe0f", stringResource(R.string.burn_row_balance), signed(eaten - info.burned), stringResource(R.string.burn_row_balance_sub))
+            if (target != null && offset != null) {
+                val room = target - eaten
+                BurnRow(
+                    "\ud83d\udfe2", stringResource(if (room >= 0) R.string.burn_row_target else R.string.burn_row_target_over), "${abs(room)}",
+                    stringResource(R.string.burn_row_target_sub, target, signed(offset)),
+                )
+            }
             val left = goal - eaten
             if (goal > 0) {
                 BurnRow(

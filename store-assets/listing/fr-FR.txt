@@ -17,6 +17,7 @@ FONCTIONS
 • Objectifs quotidiens par profil, avec planning hebdomadaire
 • Historique et statistiques
 • Health Connect : exporter les repas, inclure la dépense, ou tout désactiver
+• Objectif selon la dépense : p. ex. 500 kcal de moins que dépensé, avec son propre repère sur la barre
 • Masquer certains nutriments, par exemple les fibres
 • Thème sombre, Material You, 11 langues
 

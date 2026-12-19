@@ -363,4 +363,11 @@
     <string name="copy_title">کھانا کاپی کریں</string>
     <string name="copy_text">کاپی کس دن اور کس وقت درج کی جائے؟</string>
     <string name="copy_confirm">کاپی کریں</string>
+    <string name="settings_burn_target">خرچ کے لحاظ سے ہدف</string>
+    <string name="settings_burn_target_desc">خرچ کی پٹی میں دوسرا نشان: جتنا جلائیں اس سے کم یا زیادہ کھائیں۔</string>
+    <string name="settings_burn_target_value">روزانہ %1$s kcal</string>
+    <string name="settings_burn_target_need">“جلائی گئی کیلوریز شامل کریں” ضروری ہے۔</string>
+    <string name="burn_row_target">میرے ہدف تک باقی</string>
+    <string name="burn_row_target_over">میرے ہدف سے اوپر</string>
+    <string name="burn_row_target_sub">%1$d kcal (خرچ کے مقابلے %2$s)</string>
 </resources>

@@ -17,6 +17,7 @@ FUNKTIONEN
 • Tagesziele als Profile, mit Wochenplan
 • Verlauf und Statistiken
 • Health Connect: Mahlzeiten exportieren, Verbrauch einbeziehen, oder ganz abschalten
+• Ziel zum Verbrauch: z. B. 500 kcal weniger essen als verbrannt, als eigener Strich in der Verbrauchsanzeige
 • Nährstoffe wie Ballaststoffe einzeln ausblenden
 • Dunkles Design, Material You, 11 Sprachen
 

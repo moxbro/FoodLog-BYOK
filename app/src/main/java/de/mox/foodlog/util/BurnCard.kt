@@ -20,3 +20,12 @@ fun burnWeek(date: LocalDate, eaten: Map<LocalDate, Double>, burn: Map<LocalDate
         activeAverage = if (active.isEmpty()) null else active.average().roundToInt(),
     )
 }
+
+/**
+ * The second mark in the burn bar: the user wants to eat [offset] kcal less (negative) or more than they burn.
+ * Based on the forecast for today and the day's total for past days; null while today's forecast is unknown.
+ */
+fun burnTarget(burned: Int, forecast: Int?, isToday: Boolean, offset: Int?): Int? {
+    if (offset == null || (isToday && forecast == null)) return null
+    return ((forecast ?: burned) + offset).coerceAtLeast(0)
+}

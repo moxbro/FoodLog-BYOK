@@ -17,6 +17,7 @@ RECURSOS
 • Metas diárias por perfis, com plano semanal
 • Histórico e estatísticas
 • Health Connect: exportar refeições, incluir o gasto, ou desligar
+• Meta em relação ao gasto: ex. 500 kcal a menos do que você queima, com marca própria na barra
 • Oculte nutrientes como fibras
 • Tema escuro, Material You, 11 idiomas
 

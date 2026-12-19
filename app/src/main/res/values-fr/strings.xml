@@ -365,4 +365,11 @@
     <string name="copy_title">Copier le repas</string>
     <string name="copy_text">Quel jour et à quelle heure enregistrer la copie ?</string>
     <string name="copy_confirm">Copier</string>
+    <string name="settings_burn_target">Objectif selon la dépense</string>
+    <string name="settings_burn_target_desc">Deuxième repère sur la barre de dépense : manger moins ou plus que ce que vous brûlez.</string>
+    <string name="settings_burn_target_value">%1$s kcal par jour</string>
+    <string name="settings_burn_target_need">Nécessite « Inclure les calories dépensées ».</string>
+    <string name="burn_row_target">Reste pour mon objectif</string>
+    <string name="burn_row_target_over">Au-dessus de mon objectif</string>
+    <string name="burn_row_target_sub">%1$d kcal (%2$s par rapport à la dépense)</string>
 </resources>

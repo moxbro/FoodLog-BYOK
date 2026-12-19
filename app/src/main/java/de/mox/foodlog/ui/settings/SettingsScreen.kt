@@ -294,6 +294,26 @@ fun SettingsScreen(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(horizontal = 20.dp),
             )
+            ToggleRow(
+                title = stringResource(R.string.settings_burn_target),
+                description = stringResource(R.string.settings_burn_target_desc) +
+                    if (form.includeBurn) "" else " " + stringResource(R.string.settings_burn_target_need),
+                checked = form.burnTargetOn && form.includeBurn,
+                enabled = form.includeBurn,
+                onChange = viewModel::setBurnTargetOn,
+            )
+            if (form.burnTargetOn && form.includeBurn) {
+                Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp), verticalAlignment = Alignment.CenterVertically) {
+                    val value = form.burnTargetKcal
+                    FilledTonalButton(onClick = { viewModel.stepBurnTarget(-50) }) { Text("\u2212") }
+                    Text(
+                        stringResource(R.string.settings_burn_target_value, (if (value > 0) "+" else if (value < 0) "\u2212" else "\u00b1") + kotlin.math.abs(value)),
+                        style = MaterialTheme.typography.titleMedium, textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                        modifier = Modifier.weight(1f),
+                    )
+                    FilledTonalButton(onClick = { viewModel.stepBurnTarget(50) }) { Text("+") }
+                }
+            }
             if (!form.goalsValid) {
                 StatusText(stringResource(R.string.settings_invalid), MaterialTheme.colorScheme.error)
             }

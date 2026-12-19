@@ -363,4 +363,11 @@
     <string name="settings_health_use">Use Health Connect</string>
     <string name="settings_health_use_desc">Off: nothing is exported or imported and no permission is asked for.</string>
     <string name="settings_nutrients_hint">Switch off what you do not want to track. The values stay stored.</string>
+    <string name="settings_burn_target">Target relative to burn</string>
+    <string name="settings_burn_target_desc">Second mark in the burn bar: eat less or more than you burn.</string>
+    <string name="settings_burn_target_value">%1$s kcal per day</string>
+    <string name="settings_burn_target_need">Needs “Include burned calories”.</string>
+    <string name="burn_row_target">Left to my target</string>
+    <string name="burn_row_target_over">Over my target</string>
+    <string name="burn_row_target_sub">%1$d kcal (%2$s vs. burned)</string>
 </resources>

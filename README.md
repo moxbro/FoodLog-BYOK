@@ -13,6 +13,7 @@ you rely on it, and open an issue if something is wrong.
 - Meals from text or photo (your key), barcode scanner, product search (Open Food Facts, BLS, Swiss nutrient database)
 - Frequent foods and favourites, goal profiles with a weekly plan, history and statistics
 - Health Connect export and burned-energy import, each optional, or switched off completely
+- Optional target relative to what you burn (e.g. 500 kcal less), shown in the burn bar
 - Hide single nutrients, dark theme, Material You, 11 languages
 - Data stays on the device
 

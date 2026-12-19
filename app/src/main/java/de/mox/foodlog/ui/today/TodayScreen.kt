@@ -174,7 +174,7 @@ fun TodayScreen(
     val eatenBefore by viewModel.eatenBefore.collectAsStateWithLifecycle()
     burnInfo?.takeIf { burnOpen && it.day == date }?.let { info ->
         BurnCardDialog(
-            info = info, eaten = eaten, goal = goals.kcal,
+            info = info, eaten = eaten, goal = goals.kcal, offset = current.burnOffset,
             week = de.mox.foodlog.util.burnWeek(date, eatenBefore, info.before) { goalPlan.goalsFor(it, current.goals).kcal },
             onDismiss = { burnOpen = false },
         )
@@ -266,7 +266,10 @@ fun TodayScreen(
                 unit = stringResource(R.string.unit_g),
                 modifier = Modifier.fillMaxWidth(),
                 footer = burned?.takeIf { it > 0 }?.let { burnedKcal ->
-                    { BurnLine(eaten, burnedKcal, burnInfo?.forecast, onClick = { burnOpen = true }) }
+                    {
+                        val target = de.mox.foodlog.util.burnTarget(burnedKcal, burnInfo?.forecast, date == java.time.LocalDate.now(), current.burnOffset)
+                        BurnLine(eaten, burnedKcal, burnInfo?.forecast, onClick = { burnOpen = true }, target = target)
+                    }
                 },
             )
         }

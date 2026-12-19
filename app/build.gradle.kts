@@ -31,8 +31,8 @@ android {
         applicationId = "de.mox.foodlog"
         minSdk = 28
         targetSdk = 37
-        versionCode = 76
-        versionName = "0.9.61"
+        versionCode = 77
+        versionName = "0.9.62"
     }
 
     flavorDimensions += "edition"

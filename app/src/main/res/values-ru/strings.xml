@@ -367,4 +367,11 @@
     <string name="copy_title">Копировать приём пищи</string>
     <string name="copy_text">На какой день и время записать копию?</string>
     <string name="copy_confirm">Копировать</string>
+    <string name="settings_burn_target">Цель от расхода</string>
+    <string name="settings_burn_target_desc">Вторая отметка на шкале расхода: есть меньше или больше, чем сжигаете.</string>
+    <string name="settings_burn_target_value">%1$s ккал в день</string>
+    <string name="settings_burn_target_need">Требуется «Учитывать сожжённые калории».</string>
+    <string name="burn_row_target">Осталось до моей цели</string>
+    <string name="burn_row_target_over">Сверх моей цели</string>
+    <string name="burn_row_target_sub">%1$d ккал (%2$s к расходу)</string>
 </resources>

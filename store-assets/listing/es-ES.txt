@@ -17,6 +17,7 @@ FUNCIONES
 • Objetivos diarios por perfiles, con plan semanal
 • Historial y estadísticas
 • Health Connect: exportar comidas, incluir el gasto, o desactivarlo
+• Objetivo según el gasto: p. ej. 500 kcal menos de lo que quemas, con su propia marca en la barra
 • Oculta nutrientes como la fibra
 • Tema oscuro, Material You, 11 idiomas
 

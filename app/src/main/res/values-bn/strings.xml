@@ -363,4 +363,11 @@
     <string name="copy_title">খাবার কপি করুন</string>
     <string name="copy_text">কপিটি কোন দিন ও কোন সময়ে নথিভুক্ত হবে?</string>
     <string name="copy_confirm">কপি করুন</string>
+    <string name="settings_burn_target">খরচের ভিত্তিতে লক্ষ্য</string>
+    <string name="settings_burn_target_desc">খরচের বারে দ্বিতীয় দাগ: যতটা খরচ করেন তার চেয়ে কম বা বেশি খান।</string>
+    <string name="settings_burn_target_value">দিনে %1$s kcal</string>
+    <string name="settings_burn_target_need">“খরচ হওয়া ক্যালরি অন্তর্ভুক্ত করুন” প্রয়োজন।</string>
+    <string name="burn_row_target">আমার লক্ষ্য পর্যন্ত বাকি</string>
+    <string name="burn_row_target_over">আমার লক্ষ্যের বেশি</string>
+    <string name="burn_row_target_sub">%1$d kcal (খরচের তুলনায় %2$s)</string>
 </resources>

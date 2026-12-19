@@ -371,4 +371,11 @@
     <string name="copy_title">نسخ الوجبة</string>
     <string name="copy_text">في أي يوم ووقت تُسجَّل النسخة؟</string>
     <string name="copy_confirm">نسخ</string>
+    <string name="settings_burn_target">هدف نسبةً إلى الحرق</string>
+    <string name="settings_burn_target_desc">علامة ثانية في شريط الحرق: تناول أقل أو أكثر مما تحرق.</string>
+    <string name="settings_burn_target_value">%1$s سعرة في اليوم</string>
+    <string name="settings_burn_target_need">يتطلب «تضمين السعرات المحروقة».</string>
+    <string name="burn_row_target">المتبقي لهدفي</string>
+    <string name="burn_row_target_over">فوق هدفي</string>
+    <string name="burn_row_target_sub">%1$d سعرة (%2$s مقارنة بالحرق)</string>
 </resources>

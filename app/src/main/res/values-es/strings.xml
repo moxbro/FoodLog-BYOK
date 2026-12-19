@@ -365,4 +365,11 @@
     <string name="copy_title">Copiar comida</string>
     <string name="copy_text">¿En qué día y a qué hora se debe registrar la copia?</string>
     <string name="copy_confirm">Copiar</string>
+    <string name="settings_burn_target">Objetivo según el gasto</string>
+    <string name="settings_burn_target_desc">Segunda marca en la barra de gasto: comer menos o más de lo que quemas.</string>
+    <string name="settings_burn_target_value">%1$s kcal al día</string>
+    <string name="settings_burn_target_need">Requiere «Incluir calorías quemadas».</string>
+    <string name="burn_row_target">Hasta mi objetivo</string>
+    <string name="burn_row_target_over">Por encima de mi objetivo</string>
+    <string name="burn_row_target_sub">%1$d kcal (%2$s respecto al gasto)</string>
 </resources>

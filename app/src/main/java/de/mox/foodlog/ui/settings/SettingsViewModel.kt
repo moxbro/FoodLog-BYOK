@@ -46,6 +46,8 @@ data class SettingsForm(
     val modelId: String = "",
     val photoModelId: String = "",
     val includeBurn: Boolean = false,
+    val burnTargetOn: Boolean = false,
+    val burnTargetKcal: Int = -500,
     val syncHealth: Boolean = false,
     val hiddenNutrients: Set<Nutrient> = emptySet(),
     val healthEnabled: Boolean = true,
@@ -119,6 +121,8 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
                 modelId = saved.effectiveModel,
                 photoModelId = saved.photoModelId,
                 includeBurn = saved.includeBurn,
+                burnTargetOn = saved.burnTargetOn,
+                burnTargetKcal = saved.burnTargetKcal,
                 syncHealth = saved.syncHealth,
                 hiddenNutrients = saved.hiddenNutrients,
                 healthEnabled = saved.healthEnabled,
@@ -137,7 +141,7 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
             repository.settings.collect { s ->
                 _form.update {
                     it.copy(
-                        modelId = s.effectiveModel, photoModelId = s.photoModelId, includeBurn = s.includeBurn,
+                        modelId = s.effectiveModel, photoModelId = s.photoModelId, includeBurn = s.includeBurn, burnTargetOn = s.burnTargetOn, burnTargetKcal = s.burnTargetKcal,
                         syncHealth = s.syncHealth, hiddenNutrients = s.hiddenNutrients, healthEnabled = s.healthEnabled, aiEnabled = s.aiEnabled, reviewBeforeSave = s.reviewBeforeSave, showTokenUsage = s.showTokenUsage, theme = s.theme,
                         dynamicColor = s.dynamicColor, accentColor = s.accentColor,
                         nutrientOrder = s.nutrientOrder,
@@ -209,6 +213,14 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
 
     fun setIncludeBurn(enabled: Boolean) {
         viewModelScope.launch { repository.update { it.copy(includeBurn = enabled) } }
+    }
+
+    fun setBurnTargetOn(enabled: Boolean) {
+        viewModelScope.launch { repository.update { it.copy(burnTargetOn = enabled) } }
+    }
+
+    fun stepBurnTarget(delta: Int) {
+        viewModelScope.launch { repository.update { it.copy(burnTargetKcal = (it.burnTargetKcal + delta).coerceIn(-1500, 1500)) } }
     }
 
     fun setReviewBeforeSave(enabled: Boolean) {

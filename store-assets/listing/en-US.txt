@@ -17,6 +17,7 @@ FEATURES
 • Daily goals as profiles, with a weekly plan
 • History and statistics
 • Health Connect: export meals, include energy burned, or switch it off
+• Target relative to burn: e.g. eat 500 kcal less than you burn, shown as its own mark in the burn bar
 • Hide single nutrients such as fiber
 • Dark theme, Material You, 11 languages
 
