@@ -1,5 +1,7 @@
 # FoodLog BYOK
 
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=de.mox.foodlog)** (in review, the link works once Google has approved the app)
+
 A calorie and nutrition tracker for Android (Kotlin, Jetpack Compose) with no account, no ads and no server of its own.
 
 **BYOK = bring your own key.** The AI features (estimate a meal from text or photo, ask about your day) use your own
