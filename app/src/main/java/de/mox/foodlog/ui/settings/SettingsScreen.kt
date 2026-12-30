@@ -1,5 +1,6 @@
 package de.mox.foodlog.ui.settings
 
+import androidx.compose.material3.OutlinedButton
 import android.content.Intent
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -173,6 +174,32 @@ fun SettingsScreen(
                 onChange = viewModel::setAiEnabled,
             )
             if (form.aiEnabled) {
+            // The sign-in only makes sense for OpenRouter itself, not for another API address.
+            if (form.baseUrl.isBlank()) {
+                Column(Modifier.padding(horizontal = 16.dp)) {
+                    if (form.apiKey.isBlank()) {
+                        Button(onClick = { viewModel.connectOpenRouter(context) }, modifier = Modifier.fillMaxWidth()) {
+                            Text(stringResource(R.string.connect_button))
+                        }
+                    } else {
+                        OutlinedButton(onClick = { viewModel.connectOpenRouter(context) }, modifier = Modifier.fillMaxWidth()) {
+                            Text(stringResource(R.string.connect_again))
+                        }
+                    }
+                    Text(
+                        stringResource(R.string.connect_hint),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(top = 6.dp),
+                    )
+                    TextButton(onClick = {
+                        context.startActivity(
+                            Intent(Intent.ACTION_VIEW, Uri.parse("https://openrouter.ai/settings/credits"))
+                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                        )
+                    }) { Text(stringResource(R.string.connect_credits)) }
+                }
+            }
             Box(Modifier.padding(horizontal = 16.dp)) {
                 FoodTextField(
                     value = form.apiKey,

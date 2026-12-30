@@ -4,7 +4,10 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
-const val DEFAULT_MODEL_ID = "google/gemini-2.5-flash"
+const val DEFAULT_MODEL_ID = "google/gemini-3.5-flash-lite"
+
+/** Models OpenRouter no longer offers; a stored choice of one of them falls back to the default. */
+val RETIRED_MODEL_IDS = setOf("google/gemini-2.5-flash")
 
 data class LlmModel(
     val id: String,

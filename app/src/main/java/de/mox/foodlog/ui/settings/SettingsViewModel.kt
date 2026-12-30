@@ -137,6 +137,14 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
             )
             _form.value = form.copy(baseline = form.current)
             refreshHealth()
+            // A sign-in with OpenRouter stores the key on its own; show it here.
+            launch {
+                container.connect.connected.collect { count ->
+                    if (count == 0) return@collect
+                    val key = repository.apiKey()
+                    _form.update { it.copy(apiKey = key, keyCheck = KeyCheck.Idle, baseline = it.baseline.copy(apiKey = key)) }
+                }
+            }
             // The model picker and toggles write straight to the repository; mirror them here.
             repository.settings.collect { s ->
                 _form.update {
@@ -173,6 +181,8 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
             onDone()
         }
     }
+
+    fun connectOpenRouter(context: android.content.Context) = container.connect.start(context)
 
     fun setTheme(mode: ThemeMode) {
         viewModelScope.launch { repository.update { it.copy(theme = mode) } }

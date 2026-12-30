@@ -27,16 +27,30 @@ class AnalysisService : Service() {
         } else {
             startForeground(AnalysisNotifications.WORKING_ID, notification)
         }
+        synchronized(lock) {
+            starting = false
+            // The analysis already ended while the service was still starting.
+            if (stopWanted) stopSelf()
+        }
         return START_NOT_STICKY
     }
 
     companion object {
-        fun start(context: Context) {
-            runCatching { ContextCompat.startForegroundService(context, Intent(context, AnalysisService::class.java)) }
+        private val lock = Any()
+        private var starting = false
+        private var stopWanted = false
+
+        fun start(context: Context) = synchronized(lock) {
+            stopWanted = false
+            starting = runCatching { ContextCompat.startForegroundService(context, Intent(context, AnalysisService::class.java)) }.isSuccess
         }
 
-        fun stop(context: Context) {
-            context.stopService(Intent(context, AnalysisService::class.java))
+        /**
+         * Stopping a service that has not reached startForeground() yet makes Android kill the app (an analysis without
+         * a key fails within milliseconds), so in that case the service stops itself once it is up.
+         */
+        fun stop(context: Context): Unit = synchronized(lock) {
+            if (starting) stopWanted = true else context.stopService(Intent(context, AnalysisService::class.java))
         }
     }
 }

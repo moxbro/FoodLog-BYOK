@@ -63,6 +63,13 @@ class OpenRouterClient(
         return execute(request)
     }
 
+    /** Trades the one-time code of the OpenRouter sign-in for an API key. */
+    suspend fun exchangeCode(code: String, verifier: String, url: String = OpenRouterAuth.KEYS_URL): String {
+        val request = Request.Builder().url(url)
+            .post(OpenRouterAuth.exchangeBody(code, verifier).toRequestBody(JSON_MEDIA)).build()
+        return OpenRouterAuth.parseKey(execute(request)) ?: throw LlmException.BadResponse("Reply has no key")
+    }
+
     suspend fun checkKey(baseUrl: String, apiKey: String): KeyInfo {
         if (apiKey.isBlank()) throw LlmException.MissingKey()
         val request = Request.Builder().url("$baseUrl/key").header("Authorization", "Bearer $apiKey").get().build()

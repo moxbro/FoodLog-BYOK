@@ -1,11 +1,11 @@
-# FoodLog BYOK
+# FoodLog (BYOK)
 
 **[Get it on Google Play](https://play.google.com/store/apps/details?id=de.mox.foodlog)**
 
 A calorie and nutrition tracker for Android (Kotlin, Jetpack Compose) with no account, no ads and no server of its own.
 
 **BYOK = bring your own key.** The AI features (estimate a meal from text or photo, ask about your day) use your own
-[OpenRouter](https://openrouter.ai) API key. You choose the model and pay OpenRouter for what you use. Without a key, or with AI
+[OpenRouter](https://openrouter.ai) API key – or just tap **Connect with OpenRouter** and sign in. You choose the model and pay OpenRouter for what you use. Without a key, or with AI
 switched off, the app works as a plain tracker.
 
 This app is **vibecoded**: it was written together with an AI. It is covered by unit tests and used daily. Read the code before

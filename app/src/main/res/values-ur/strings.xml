@@ -33,7 +33,7 @@
     <string name="history_avg">یومیہ اوسط (کیلوری)</string>
 
     <string name="settings_title">ترتیبات</string>
-    <string name="settings_openrouter">اے آئی اور OpenRouter</string>
+    <string name="settings_openrouter">AI · BYOK (OpenRouter)</string>
     <string name="settings_api_key">API کلید</string>
     <string name="settings_api_key_hint">صرف اسی آلے پر خفیہ کردہ شکل میں محفوظ ہوتی ہے۔</string>
     <string name="settings_show">دکھائیں</string>
@@ -370,4 +370,10 @@
     <string name="burn_row_target">میرے ہدف تک باقی</string>
     <string name="burn_row_target_over">میرے ہدف سے اوپر</string>
     <string name="burn_row_target_sub">%1$d kcal (خرچ کے مقابلے %2$s)</string>
+    <string name="connect_button">OpenRouter سے جڑیں</string>
+    <string name="connect_again">OpenRouter سے دوبارہ جڑیں</string>
+    <string name="connect_hint">ایک بار سائن ان کریں، کوئی کلید کاپی نہیں کرنی۔ BYOK: OpenRouter کو صرف استعمال کی ادائیگی کریں، اس لیے کچھ کریڈٹ ڈالیں۔</string>
+    <string name="connect_credits">کریڈٹ ڈالیں</string>
+    <string name="connect_ok">OpenRouter سے جڑ گئے</string>
+    <string name="connect_failed">OpenRouter سے جڑنا ناکام رہا۔ دوبارہ کوشش کریں یا کلید پیسٹ کریں۔</string>
 </resources>

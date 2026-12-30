@@ -28,6 +28,7 @@ class AppContainer(val app: Application) {
     val settings = SettingsRepository(app, ApiKeyStore(app))
     val foods = FoodRepository(database, FrequentRemovals(app))
     val llm by lazy { OpenRouterClient() }
+    val connect by lazy { de.mox.foodlog.data.llm.OpenRouterConnect(app, settings, llm, appScope) }
     val usage by lazy { de.mox.foodlog.data.llm.UsageStore(app) }
     val pending = PendingStore(File(app.filesDir, "pending_analysis.json"))
     val openFoodFacts by lazy { de.mox.foodlog.data.food.OpenFoodFacts() }

@@ -33,7 +33,7 @@
     <string name="history_avg">Daily average (kcal)</string>
 
     <string name="settings_title">Settings</string>
-    <string name="settings_openrouter">AI &amp; OpenRouter</string>
+    <string name="settings_openrouter">AI · BYOK (OpenRouter)</string>
     <string name="settings_api_key">API key</string>
     <string name="settings_api_key_hint">Stored encrypted on this device only.</string>
     <string name="settings_show">Show</string>
@@ -370,4 +370,10 @@
     <string name="burn_row_target">Left to my target</string>
     <string name="burn_row_target_over">Over my target</string>
     <string name="burn_row_target_sub">%1$d kcal (%2$s vs. burned)</string>
+    <string name="connect_button">Connect with OpenRouter</string>
+    <string name="connect_again">Reconnect with OpenRouter</string>
+    <string name="connect_hint">Sign in once, no key to copy. BYOK: you pay OpenRouter only for what you use, so top up some credit.</string>
+    <string name="connect_credits">Add credit</string>
+    <string name="connect_ok">Connected with OpenRouter</string>
+    <string name="connect_failed">Connecting with OpenRouter failed. Try again or paste a key.</string>
 </resources>

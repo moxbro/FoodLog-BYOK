@@ -1,6 +1,6 @@
 # Privacy policy: FoodLog BYOK
 
-*Deutsch weiter unten. Last updated: 2026-12-19.*
+*Deutsch weiter unten. Last updated: 2026-12-30.*
 
 FoodLog BYOK has no server of its own, no account and no advertising. The developer receives no data from the app unless you
 send a report yourself.
@@ -12,6 +12,8 @@ or the API key.
 **Sent only when you trigger it:**
 - AI features: your description, photo, and for questions the day's meals and goals go to OpenRouter and the model you chose,
   with your API key (or to the API address you set). Their privacy terms apply.
+- "Connect with OpenRouter": your browser signs you in at OpenRouter and returns through a small page hosted on GitHub Pages,
+  which hands a one-time code to the app. GitHub sees that request like any page visit.
 - Product search and barcodes: the search words or the barcode number go to Open Food Facts, together with your device's
   language and country.
 - Barcode scanning uses the Google code scanner from Google Play services. Google's library may send usage and diagnostic
@@ -41,6 +43,8 @@ weder Fotos noch den API-Key.
 **Gesendet nur, wenn du es auslöst:**
 - KI-Funktionen: Beschreibung, Foto und bei Fragen die Mahlzeiten und Ziele des Tages gehen mit deinem API-Key an
   OpenRouter und das gewählte Modell (oder an die von dir eingestellte API-Adresse). Es gelten deren Datenschutzbestimmungen.
+- „Mit OpenRouter verbinden“: Dein Browser meldet dich bei OpenRouter an und kommt über eine kleine Seite bei GitHub Pages
+  zurück, die einen Einmal-Code an die App weitergibt. GitHub sieht diesen Aufruf wie jeden Seitenbesuch.
 - Produktsuche und Barcode: Suchbegriffe oder Barcode-Nummer gehen an Open Food Facts, zusammen mit Sprache und Land deines Geräts.
 - Der Barcode-Scanner kommt aus den Google-Play-Diensten. Googles Bibliothek kann Nutzungs- und Diagnosedaten zum Scanner
   an Google senden; es gelten Googles Bedingungen.

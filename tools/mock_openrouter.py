@@ -14,7 +14,7 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 MODELS = [
-    ("google/gemini-2.5-flash", "Google: Gemini 2.5 Flash", ["text", "image"], "0.0000003", "0.0000025", True),
+    ("google/gemini-3.5-flash-lite", "Google: Gemini 3.5 Flash Lite", ["text", "image"], "0.0000003", "0.0000025", True),
     ("openai/gpt-4o-mini", "OpenAI: GPT-4o-mini", ["text", "image"], "0.00000015", "0.0000006", True),
     ("anthropic/claude-sonnet-4.5", "Anthropic: Claude Sonnet 4.5", ["text", "image"], "0.000003", "0.000015", False),
     ("meta-llama/llama-3.3-70b-instruct", "Meta: Llama 3.3 70B Instruct", ["text"], "0.0000001", "0.00000025", False),

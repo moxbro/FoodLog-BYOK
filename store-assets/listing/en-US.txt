@@ -1,14 +1,15 @@
 ### Title (30)
-FoodLog BYOK
+FoodLog: AI Calorie Counter
 
 ### Short description (80)
-Calorie tracker: AI with your own key (BYOK), no account, open source
+Calories from a photo, no subscription: AI with your own key (BYOK), no account
 
 ### Full description (4000)
-FoodLog BYOK is a calorie and nutrition tracker with no account, no ads and no subscription. Your data stays on your device.
+FoodLog is a calorie and nutrition tracker with no account, no ads and no subscription. Your data stays on your device.
 
 BYOK = BRING YOUR OWN KEY
 The AI features (estimate a meal from text or photo, ask about your day) use your own OpenRouter API key. You choose the model and pay only for what you use, directly to OpenRouter. No key? Use the app without AI, or switch AI off completely.
+New: “Connect with OpenRouter” – sign in once, no key to copy. You need an OpenRouter account and some credit.
 
 FEATURES
 • Estimate meals from text or photo (with your key)
@@ -31,4 +32,4 @@ It is vibecoded, written together with an AI, and well tested: more than 100 aut
 Values are estimates and not medical advice.
 
 ### Release notes (500)
-First release.
+New: connect to OpenRouter with one button. New default model, as the old one is no longer offered.

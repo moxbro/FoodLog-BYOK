@@ -33,7 +33,7 @@
     <string name="history_avg">দৈনিক গড় (ক্যালরি)</string>
 
     <string name="settings_title">সেটিংস</string>
-    <string name="settings_openrouter">এআই ও OpenRouter</string>
+    <string name="settings_openrouter">AI · BYOK (OpenRouter)</string>
     <string name="settings_api_key">API কী</string>
     <string name="settings_api_key_hint">শুধু এই ডিভাইসে এনক্রিপ্ট করে সংরক্ষিত থাকে।</string>
     <string name="settings_show">দেখান</string>
@@ -370,4 +370,10 @@
     <string name="burn_row_target">আমার লক্ষ্য পর্যন্ত বাকি</string>
     <string name="burn_row_target_over">আমার লক্ষ্যের বেশি</string>
     <string name="burn_row_target_sub">%1$d kcal (খরচের তুলনায় %2$s)</string>
+    <string name="connect_button">OpenRouter-এর সাথে সংযোগ করুন</string>
+    <string name="connect_again">OpenRouter-এর সাথে আবার সংযোগ করুন</string>
+    <string name="connect_hint">একবার সাইন ইন করুন, কোনো কী কপি করতে হবে না। BYOK: শুধু ব্যবহারের জন্য OpenRouter-কে টাকা দিন, তাই কিছু ক্রেডিট যোগ করুন।</string>
+    <string name="connect_credits">ক্রেডিট যোগ করুন</string>
+    <string name="connect_ok">OpenRouter-এর সাথে সংযুক্ত</string>
+    <string name="connect_failed">OpenRouter-এর সাথে সংযোগ করা যায়নি। আবার চেষ্টা করুন বা একটি কী পেস্ট করুন।</string>
 </resources>

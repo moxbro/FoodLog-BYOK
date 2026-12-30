@@ -8,6 +8,7 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import de.mox.foodlog.data.goals.GoalPlan
 import de.mox.foodlog.data.llm.DEFAULT_MODEL_ID
+import de.mox.foodlog.data.llm.RETIRED_MODEL_IDS
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -57,8 +58,8 @@ data class AppSettings(
     /** The nutrients to show, in the user's order. */
     val burnOffset: Int? get() = burnTargetKcal.takeIf { burnTargetOn && includeBurn }
     val shownNutrients: List<Nutrient> get() = nutrientOrder.filter { it !in hiddenNutrients }
-    val effectiveModel: String get() = modelId.ifBlank { DEFAULT_MODEL_ID }
-    val effectivePhotoModel: String get() = photoModelId.ifBlank { effectiveModel }
+    val effectiveModel: String get() = modelId.takeUnless { it.isBlank() || it in RETIRED_MODEL_IDS } ?: DEFAULT_MODEL_ID
+    val effectivePhotoModel: String get() = photoModelId.takeUnless { it.isBlank() || it in RETIRED_MODEL_IDS } ?: effectiveModel
     val effectiveBaseUrl: String get() = baseUrl.trim().ifBlank { DEFAULT_BASE_URL }.trimEnd('/')
 }
 

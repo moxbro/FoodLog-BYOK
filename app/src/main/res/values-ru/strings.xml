@@ -33,7 +33,7 @@
     <string name="history_avg">Среднее за день (ккал)</string>
 
     <string name="settings_title">Настройки</string>
-    <string name="settings_openrouter">ИИ и OpenRouter</string>
+    <string name="settings_openrouter">ИИ · BYOK (OpenRouter)</string>
     <string name="settings_api_key">Ключ API</string>
     <string name="settings_api_key_hint">Хранится в зашифрованном виде только на этом устройстве.</string>
     <string name="settings_show">Показать</string>
@@ -374,4 +374,10 @@
     <string name="burn_row_target">Осталось до моей цели</string>
     <string name="burn_row_target_over">Сверх моей цели</string>
     <string name="burn_row_target_sub">%1$d ккал (%2$s к расходу)</string>
+    <string name="connect_button">Подключить OpenRouter</string>
+    <string name="connect_again">Подключить OpenRouter заново</string>
+    <string name="connect_hint">Один вход, ключ копировать не нужно. BYOK: вы платите OpenRouter только за использование, поэтому пополните баланс.</string>
+    <string name="connect_credits">Пополнить баланс</string>
+    <string name="connect_ok">OpenRouter подключён</string>
+    <string name="connect_failed">Не удалось подключить OpenRouter. Повторите или вставьте ключ.</string>
 </resources>

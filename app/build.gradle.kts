@@ -31,8 +31,9 @@ android {
         applicationId = "de.mox.foodlog"
         minSdk = 28
         targetSdk = 37
-        versionCode = 77
-        versionName = "0.9.62"
+        versionCode = 78
+        versionName = "0.9.63"
+        manifestPlaceholders["connectScheme"] = "foodlog-private"
     }
 
     flavorDimensions += "edition"
@@ -41,8 +42,9 @@ android {
         create("store") {
             dimension = "edition"
             applicationId = "de.mox.foodlog"
-            versionCode = 1
-            versionName = "1.0.0"
+            versionCode = 2
+            versionName = "1.1.0"
+            manifestPlaceholders["connectScheme"] = "foodlog-byok"
         }
     }
 
@@ -104,6 +106,8 @@ dependencies {
     if (hasPersonal) "personalImplementation"(libs.androidx.credentials.play)
     if (hasPersonal) "personalImplementation"(libs.googleid)
     implementation(libs.play.services.code.scanner)
+    // Replaces the outdated 1.0.0 the scanner pulls in (flagged by Play).
+    implementation(libs.androidx.fragment)
     testImplementation(libs.junit)
     debugImplementation(libs.androidx.compose.ui.tooling)
 }

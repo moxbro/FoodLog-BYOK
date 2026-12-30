@@ -33,7 +33,7 @@
     <string name="history_avg">المتوسط اليومي (سعرة)</string>
 
     <string name="settings_title">الإعدادات</string>
-    <string name="settings_openrouter">الذكاء الاصطناعي وOpenRouter</string>
+    <string name="settings_openrouter">الذكاء الاصطناعي · BYOK (OpenRouter)</string>
     <string name="settings_api_key">مفتاح API</string>
     <string name="settings_api_key_hint">يُخزَّن مشفّرًا على هذا الجهاز فقط.</string>
     <string name="settings_show">إظهار</string>
@@ -378,4 +378,10 @@
     <string name="burn_row_target">المتبقي لهدفي</string>
     <string name="burn_row_target_over">فوق هدفي</string>
     <string name="burn_row_target_sub">%1$d سعرة (%2$s مقارنة بالحرق)</string>
+    <string name="connect_button">الاتصال بـ OpenRouter</string>
+    <string name="connect_again">إعادة الاتصال بـ OpenRouter</string>
+    <string name="connect_hint">سجّل الدخول مرة واحدة دون نسخ أي مفتاح. BYOK: تدفع لـ OpenRouter مقابل استخدامك فقط، لذا أضف بعض الرصيد.</string>
+    <string name="connect_credits">إضافة رصيد</string>
+    <string name="connect_ok">تم الاتصال بـ OpenRouter</string>
+    <string name="connect_failed">تعذّر الاتصال بـ OpenRouter. حاول مجددًا أو الصق مفتاحًا.</string>
 </resources>

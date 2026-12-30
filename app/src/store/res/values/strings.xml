@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">FoodLog BYOK</string>
+    <string name="app_name">FoodLog AI</string>
     <!-- Public contact for reports; while empty, reports go to the issue tracker. -->
     <string name="support_email" translatable="false"></string>
     <string name="support_issues_url" translatable="false">https://github.com/moxbro/FoodLog-BYOK/issues/new</string>

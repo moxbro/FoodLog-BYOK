@@ -33,7 +33,7 @@
     <string name="history_avg">Média diária (kcal)</string>
 
     <string name="settings_title">Configurações</string>
-    <string name="settings_openrouter">IA e OpenRouter</string>
+    <string name="settings_openrouter">IA · BYOK (OpenRouter)</string>
     <string name="settings_api_key">Chave de API</string>
     <string name="settings_api_key_hint">Armazenada criptografada somente neste dispositivo.</string>
     <string name="settings_show">Mostrar</string>
@@ -372,4 +372,10 @@
     <string name="burn_row_target">Até a minha meta</string>
     <string name="burn_row_target_over">Acima da minha meta</string>
     <string name="burn_row_target_sub">%1$d kcal (%2$s em relação ao gasto)</string>
+    <string name="connect_button">Conectar ao OpenRouter</string>
+    <string name="connect_again">Reconectar ao OpenRouter</string>
+    <string name="connect_hint">Entre uma vez, sem copiar chaves. BYOK: você paga ao OpenRouter só o que usar, então adicione algum crédito.</string>
+    <string name="connect_credits">Adicionar crédito</string>
+    <string name="connect_ok">Conectado ao OpenRouter</string>
+    <string name="connect_failed">Falha ao conectar ao OpenRouter. Tente de novo ou cole uma chave.</string>
 </resources>

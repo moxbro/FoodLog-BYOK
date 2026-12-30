@@ -1,14 +1,15 @@
 ### Title (30)
-FoodLog BYOK
+FoodLog : calories par IA
 
 ### Short description (80)
-Suivi des calories : IA avec votre clé (BYOK), sans compte, open source
+Calories par photo, sans abonnement : IA avec votre clé (BYOK), sans compte
 
 ### Full description (4000)
-FoodLog BYOK suit vos calories et nutriments sans compte, sans publicité et sans abonnement. Vos données restent sur votre appareil.
+FoodLog suit vos calories et nutriments sans compte, sans publicité et sans abonnement. Vos données restent sur votre appareil.
 
 BYOK = APPORTEZ VOTRE CLÉ
 Les fonctions IA (estimer un repas à partir d’un texte ou d’une photo, poser des questions sur votre journée) utilisent votre propre clé API OpenRouter. Vous choisissez le modèle et payez uniquement votre consommation, directement à OpenRouter. Pas de clé ? Utilisez l’application sans IA ou désactivez l’IA.
+Nouveau : « Se connecter à OpenRouter » – une seule connexion, aucune clé à copier. Il faut un compte OpenRouter et un peu de crédit.
 
 FONCTIONS
 • Estimation de repas par texte ou photo (avec votre clé)
@@ -31,4 +32,4 @@ Elle est « vibecodée », écrite avec une IA, et bien testée : plus de 100 te
 Les valeurs sont des estimations et ne constituent pas un avis médical.
 
 ### Release notes (500)
-Première version.
+Nouveau : connexion à OpenRouter en un bouton. Nouveau modèle par défaut, l’ancien n’étant plus proposé.

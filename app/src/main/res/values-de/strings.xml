@@ -33,7 +33,7 @@
     <string name="history_avg">Tagesdurchschnitt (kcal)</string>
 
     <string name="settings_title">Einstellungen</string>
-    <string name="settings_openrouter">KI &amp; OpenRouter</string>
+    <string name="settings_openrouter">KI · BYOK (OpenRouter)</string>
     <string name="settings_api_key">API-Key</string>
     <string name="settings_api_key_hint">Wird verschlüsselt nur auf diesem Gerät gespeichert.</string>
     <string name="settings_show">Anzeigen</string>
@@ -370,4 +370,10 @@
     <string name="burn_row_target">Bis zu meinem Ziel</string>
     <string name="burn_row_target_over">Über meinem Ziel</string>
     <string name="burn_row_target_sub">%1$d kcal (%2$s zum Verbrauch)</string>
+    <string name="connect_button">Mit OpenRouter verbinden</string>
+    <string name="connect_again">Neu mit OpenRouter verbinden</string>
+    <string name="connect_hint">Einmal anmelden, kein Key zum Kopieren. BYOK: Du zahlst bei OpenRouter nur, was du verbrauchst, lade dafür etwas Guthaben auf.</string>
+    <string name="connect_credits">Guthaben aufladen</string>
+    <string name="connect_ok">Mit OpenRouter verbunden</string>
+    <string name="connect_failed">Verbinden mit OpenRouter fehlgeschlagen. Versuche es erneut oder füge einen Key ein.</string>
 </resources>
