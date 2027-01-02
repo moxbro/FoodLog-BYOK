@@ -6,21 +6,29 @@
 <title>Back to FoodLog</title>
 <style>
   body { font-family: system-ui, sans-serif; text-align: center; padding: 15vh 24px; color-scheme: light dark }
-  a { display: inline-block; padding: 16px 32px; border-radius: 40px; background: #1e6b47; color: #fff; text-decoration: none; font-weight: 700 }
+  [hidden] { display: none !important }
+  a { display: inline-block; margin: 6px; padding: 16px 32px; border-radius: 40px; background: #1e6b47; color: #fff; text-decoration: none; font-weight: 700 }
 </style>
 <h1>FoodLog</h1>
 <p id="msg">Tap the button to finish connecting.<br>Tippe auf den Knopf, um das Verbinden abzuschließen.</p>
-<p><a id="back" hidden>Back to the app · Zurück zur App</a></p>
+<p>
+  <a id="private" hidden>Back to FoodLog · Zurück zu FoodLog</a>
+  <a id="byok" hidden>Back to FoodLog AI · Zurück zu FoodLog AI</a>
+</p>
 <script>
   // Passes the one-time sign-in code on to the app. Without the secret kept in the app the code is useless.
   const q = new URLSearchParams(location.search);
-  const scheme = { byok: "foodlog-byok", private: "foodlog-private" }[q.get("app")];
-  if (scheme && q.get("code")) {
-    const link = scheme + "://openrouter?code=" + encodeURIComponent(q.get("code")) + "&state=" + encodeURIComponent(q.get("state") || "");
-    const a = document.getElementById("back");
-    a.href = link;
-    a.hidden = false;
-    location.replace(link);
+  const schemes = { byok: "foodlog-byok", private: "foodlog-private" };
+  const code = q.get("code"), state = q.get("state") || "";
+  // OpenRouter drops our own query parameters from the callback, so the app is named at the start of the state.
+  const app = [state.split(".")[0], q.get("app")].find(x => Object.hasOwn(schemes, x));
+  if (code) {
+    for (const name of app ? [app] : Object.keys(schemes)) {
+      const a = document.getElementById(name);
+      a.href = schemes[name] + "://openrouter?code=" + encodeURIComponent(code) + "&state=" + encodeURIComponent(state);
+      a.hidden = false;
+    }
+    if (app) location.replace(document.getElementById(app).href);
   } else {
     document.getElementById("msg").textContent = "Nothing to connect. Start in the app. · Starte das Verbinden in der App.";
   }
