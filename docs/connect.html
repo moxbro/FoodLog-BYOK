@@ -21,14 +21,13 @@
   const schemes = { byok: "foodlog-byok", private: "foodlog-private" };
   const code = q.get("code"), state = q.get("state") || "";
   // OpenRouter drops our own query parameters from the callback, so the app is named at the start of the state.
-  const app = [state.split(".")[0], q.get("app")].find(x => Object.hasOwn(schemes, x));
+  // Only one button is ever shown; without a name it is the public app.
+  const app = Object.hasOwn(schemes, state.split(".")[0]) ? state.split(".")[0] : "byok";
   if (code) {
-    for (const name of app ? [app] : Object.keys(schemes)) {
-      const a = document.getElementById(name);
-      a.href = schemes[name] + "://openrouter?code=" + encodeURIComponent(code) + "&state=" + encodeURIComponent(state);
-      a.hidden = false;
-    }
-    if (app) location.replace(document.getElementById(app).href);
+    const a = document.getElementById(app);
+    a.href = schemes[app] + "://openrouter?code=" + encodeURIComponent(code) + "&state=" + encodeURIComponent(state);
+    a.hidden = false;
+    location.replace(a.href);
   } else {
     document.getElementById("msg").textContent = "Nothing to connect. Start in the app.";
   }
