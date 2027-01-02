@@ -25,9 +25,14 @@ object OpenRouterAuth {
     fun challenge(verifier: String): String =
         encode(MessageDigest.getInstance("SHA-256").digest(verifier.toByteArray(Charsets.US_ASCII)))
 
-    /** [app] tells the callback page which of the two builds to return to. */
-    fun authUrl(app: String, verifier: String, state: String): String =
-        "https://openrouter.ai/auth?callback_url=" + URLEncoder.encode("$CALLBACK?app=$app", "UTF-8") +
+    /**
+     * [app] ("byok" or "private") leads the state, which tells the callback page which of the two builds to return to.
+     * It cannot go into the callback address: OpenRouter drops the query of that address.
+     */
+    fun newState(app: String): String = "$app.${randomToken()}"
+
+    fun authUrl(verifier: String, state: String): String =
+        "https://openrouter.ai/auth?callback_url=" + URLEncoder.encode(CALLBACK, "UTF-8") +
             "&code_challenge=" + challenge(verifier) + "&code_challenge_method=S256&state=" + state + "&key_label=FoodLog"
 
     fun exchangeBody(code: String, verifier: String): String = buildJsonObject {

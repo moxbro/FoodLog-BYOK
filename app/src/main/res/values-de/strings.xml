@@ -376,4 +376,15 @@
     <string name="connect_credits">Guthaben aufladen</string>
     <string name="connect_ok">Mit OpenRouter verbunden</string>
     <string name="connect_failed">Verbinden mit OpenRouter fehlgeschlagen. Versuche es erneut oder füge einen Key ein.</string>
+    <string name="key_replace" formatted="false">Ersetzen</string>
+    <string name="or_info_button" formatted="false">Was ist OpenRouter? Was kostet das?</string>
+    <string name="or_info_title" formatted="false">OpenRouter und Kosten</string>
+    <string name="or_info_body" formatted="false">OpenRouter ist ein Dienst, über den man mit einem Konto viele KI-Modelle nutzen kann. Für die KI-Analyse schickt FoodLog deinen Mahlzeit-Text oder dein Foto dorthin, von dort geht es an den Anbieter des Modells.\n\nDu bezahlst direkt bei OpenRouter, nur was du verbrauchst. FoodLog kostet nichts und bekommt keinen Anteil.\n\nMit dem voreingestellten Modell kostet eine Analyse meist etwa 0,1 bis 0,3 US-Cent, 1 US-Dollar reicht also für einige hundert. Stärkere Modelle kosten ein Mehrfaches.\n\nBeim Verbinden kannst du ein Ausgabenlimit setzen. Lass den Ablauf auf „No expiration“.\n\nOhne KI geht alles andere trotzdem: Barcode, Produktsuche und Eintragen von Hand.\n\nPreise Stand Januar 2027.</string>
+    <string name="setup_title">KI-Funktionen einrichten</string>
+    <string name="setup_text">Damit die KI Mahlzeiten aus Text oder Foto schätzen kann, musst du dich zuerst bei OpenRouter anmelden oder dort einen Key erstellen. Du zahlst nur, was du verbrauchst, meist deutlich unter 1 Cent pro Mahlzeit. Alles andere geht auch ohne.</string>
+    <string name="setup_key">Key selbst eingeben</string>
+    <string name="setup_later">Später</string>
+    <string name="setup_health_title">Mit Health Connect verbinden?</string>
+    <string name="setup_health_text">Wenn du möchtest, kann FoodLog deine Mahlzeiten in Health Connect speichern und von dort deinen Kalorienverbrauch lesen, zum Beispiel von einer Smartwatch. Das ist freiwillig und lässt sich später in den Einstellungen ändern.</string>
+    <string name="setup_health_connect">Verbinden</string>
 </resources>

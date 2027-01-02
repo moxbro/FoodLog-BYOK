@@ -24,15 +24,15 @@ android {
     sourceSets["main"].assets.srcDir("../tools/ki-skill")
     namespace = "de.mox.foodlog"
     compileSdk {
-        version = release(37)
+        version = release(37) { minorApiLevel = 1 }
     }
 
     defaultConfig {
         applicationId = "de.mox.foodlog"
         minSdk = 28
         targetSdk = 37
-        versionCode = 78
-        versionName = "0.9.63"
+        versionCode = 79
+        versionName = "0.9.64"
         manifestPlaceholders["connectScheme"] = "foodlog-private"
     }
 
@@ -108,6 +108,8 @@ dependencies {
     implementation(libs.play.services.code.scanner)
     // Replaces the outdated 1.0.0 the scanner pulls in (flagged by Play).
     implementation(libs.androidx.fragment)
+    // Health Connect and others pull in old Guava versions with published security advisories.
+    constraints { implementation(libs.guava) }
     testImplementation(libs.junit)
     debugImplementation(libs.androidx.compose.ui.tooling)
 }

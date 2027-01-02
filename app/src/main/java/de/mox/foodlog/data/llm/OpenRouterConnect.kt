@@ -30,10 +30,9 @@ class OpenRouterConnect(
 
     fun start(activityContext: Context) {
         val verifier = OpenRouterAuth.randomToken()
-        val state = OpenRouterAuth.randomToken()
+        val state = OpenRouterAuth.newState(if (BuildConfig.FLAVOR == "store") "byok" else "private")
         prefs.edit().putString("verifier", verifier).putString("state", state).apply()
-        val app = if (BuildConfig.FLAVOR == "store") "byok" else "private"
-        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(OpenRouterAuth.authUrl(app, verifier, state)))
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(OpenRouterAuth.authUrl(verifier, state)))
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         runCatching { activityContext.startActivity(intent) }.onFailure { toast(R.string.connect_failed) }
     }

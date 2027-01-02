@@ -19,9 +19,10 @@ class OpenRouterAuthTest {
 
     @Test
     fun authUrlCarriesCallbackChallengeAndState() {
-        val url = OpenRouterAuth.authUrl("byok", "verifier", "abc")
+        val url = OpenRouterAuth.authUrl("verifier", "abc")
         assertTrue(url.startsWith("https://openrouter.ai/auth?callback_url=https%3A%2F%2F"))
-        assertTrue("%3Fapp%3Dbyok&code_challenge=" in url)
+        assertTrue("connect.html&code_challenge=" in url)
+        assertTrue(OpenRouterAuth.newState("byok").matches(Regex("byok\\.[A-Za-z0-9_-]{43}")))
         assertTrue("&code_challenge_method=S256&state=abc" in url)
         assertTrue(OpenRouterAuth.randomToken().matches(Regex("[A-Za-z0-9_-]{43}")))
     }

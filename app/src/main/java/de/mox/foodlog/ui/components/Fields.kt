@@ -53,9 +53,11 @@ fun FoodTextField(
     visualTransformation: VisualTransformation = VisualTransformation.None,
     trailing: (@Composable () -> Unit)? = null,
     leading: (@Composable () -> Unit)? = null,
+    readOnly: Boolean = false,
 ) {
     TextField(
         value = value,
+        readOnly = readOnly,
         onValueChange = onValueChange,
         label = { Text(label, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis) },
         suffix = suffix?.let { { Text(it) } },

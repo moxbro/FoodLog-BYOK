@@ -376,4 +376,15 @@
     <string name="connect_credits">Add credit</string>
     <string name="connect_ok">Connected with OpenRouter</string>
     <string name="connect_failed">Connecting with OpenRouter failed. Try again or paste a key.</string>
+    <string name="key_replace" formatted="false">Replace</string>
+    <string name="or_info_button" formatted="false">What is OpenRouter? What does it cost?</string>
+    <string name="or_info_title" formatted="false">OpenRouter and costs</string>
+    <string name="or_info_body" formatted="false">OpenRouter is a service that gives access to many AI models with one account. For the AI analysis, FoodLog sends your meal text or photo there, and it is passed on to the provider of the model.\n\nYou pay OpenRouter directly for what you use. FoodLog costs nothing and gets no share.\n\nWith the preset model, one analysis usually costs about 0.1 to 0.3 US cents, so US$1 is enough for a few hundred. Stronger models cost several times more.\n\nWhen connecting you can set a spending limit. Leave the expiry at “No expiration”.\n\nWithout AI everything else still works: barcode, product search and manual entry.\n\nPrices as of January 2027.</string>
+    <string name="setup_title">Set up the AI features</string>
+    <string name="setup_text">To estimate meals from text or photos, you first need to sign in to OpenRouter or create a key there. You pay only for what you use, usually well under 1 cent per meal. Everything else works without it.</string>
+    <string name="setup_key">Enter a key myself</string>
+    <string name="setup_later">Later</string>
+    <string name="setup_health_title">Connect Health Connect?</string>
+    <string name="setup_health_text">If you like, FoodLog can save your meals to Health Connect and read your calories burned from there, for example from a smartwatch. This is optional and you can change it later in the settings.</string>
+    <string name="setup_health_connect">Connect</string>
 </resources>

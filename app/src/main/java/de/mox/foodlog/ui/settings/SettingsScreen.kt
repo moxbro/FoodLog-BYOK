@@ -198,20 +198,42 @@ fun SettingsScreen(
                                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
                         )
                     }) { Text(stringResource(R.string.connect_credits)) }
+                    if (BuildConfig.FLAVOR == "store") {
+                        var showInfo by rememberSaveable { mutableStateOf(false) }
+                        TextButton(onClick = { showInfo = true }) { Text(stringResource(R.string.or_info_button)) }
+                        if (showInfo) {
+                            AlertDialog(
+                                onDismissRequest = { showInfo = false },
+                                title = { Text(stringResource(R.string.or_info_title)) },
+                                text = { Text(stringResource(R.string.or_info_body), Modifier.verticalScroll(rememberScrollState())) },
+                                confirmButton = { TextButton(onClick = { showInfo = false }) { Text(stringResource(android.R.string.ok)) } },
+                            )
+                        }
+                    }
                 }
             }
             Box(Modifier.padding(horizontal = 16.dp)) {
+                // A saved key is never shown again (anyone holding the unlocked phone could copy it); it can only be replaced.
+                val saved = form.apiKey.isNotBlank() && form.apiKey == form.baseline.apiKey
                 FoodTextField(
-                    value = form.apiKey,
-                    onValueChange = { v -> viewModel.edit { copy(apiKey = v, keyCheck = KeyCheck.Idle) } },
+                    value = if (saved) "\u2022".repeat(16) else form.apiKey,
+                    onValueChange = { v -> if (!saved) viewModel.edit { copy(apiKey = v, keyCheck = KeyCheck.Idle) } },
+                    readOnly = saved,
                     label = stringResource(R.string.settings_api_key),
                     supporting = stringResource(R.string.settings_api_key_hint),
-                    visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
+                    visualTransformation = if (showKey || saved) VisualTransformation.None else PasswordVisualTransformation(),
                     // Not KeyboardType.Password: that makes password managers treat this screen as a login form.
                     keyboardType = KeyboardType.Ascii,
                     trailing = {
-                        TextButton(onClick = { showKey = !showKey }) {
-                            Text(stringResource(if (showKey) R.string.settings_hide else R.string.settings_show))
+                        if (saved) {
+                            TextButton(onClick = {
+                                showKey = false
+                                viewModel.edit { copy(apiKey = "", keyCheck = KeyCheck.Idle) }
+                            }) { Text(stringResource(R.string.key_replace)) }
+                        } else {
+                            TextButton(onClick = { showKey = !showKey }) {
+                                Text(stringResource(if (showKey) R.string.settings_hide else R.string.settings_show))
+                            }
                         }
                     },
                     modifier = Modifier.fillMaxWidth(),

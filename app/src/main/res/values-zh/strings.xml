@@ -374,4 +374,15 @@
     <string name="connect_credits">充值</string>
     <string name="connect_ok">已连接 OpenRouter</string>
     <string name="connect_failed">连接 OpenRouter 失败。请重试或粘贴密钥。</string>
+    <string name="key_replace" formatted="false">更换</string>
+    <string name="or_info_button" formatted="false">什么是 OpenRouter？费用多少？</string>
+    <string name="or_info_title" formatted="false">OpenRouter 与费用</string>
+    <string name="or_info_body" formatted="false">OpenRouter 是一项用一个账户即可使用多种 AI 模型的服务。进行 AI 分析时，FoodLog 会把餐食文字或照片发送到那里，再转交给模型提供商。\n\n你直接向 OpenRouter 支付实际用量。FoodLog 免费，也不分成。\n\n使用预设模型时，一次分析通常约 0.1 至 0.3 美分，1 美元可用几百次。更强的模型价格高数倍。\n\n连接时可以设置消费上限。有效期请保持“No expiration”。\n\n不使用 AI 时其他功能照常可用：条形码、产品搜索和手动记录。\n\n价格截至 2027 年 1 月。</string>
+    <string name="setup_title">设置 AI 功能</string>
+    <string name="setup_text">要让 AI 根据文字或照片估算餐食，需要先登录 OpenRouter 或在那里创建密钥。只按用量付费，通常每餐远低于 1 美分。其他功能无需设置即可使用。</string>
+    <string name="setup_key">手动输入密钥</string>
+    <string name="setup_later">以后再说</string>
+    <string name="setup_health_title">连接 Health Connect？</string>
+    <string name="setup_health_text">如果你愿意，FoodLog 可以把餐食保存到 Health Connect，并从中读取消耗的热量（例如来自智能手表）。这是可选的，以后可在设置中更改。</string>
+    <string name="setup_health_connect">连接</string>
 </resources>

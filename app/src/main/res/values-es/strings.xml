@@ -378,4 +378,15 @@
     <string name="connect_credits">Recargar saldo</string>
     <string name="connect_ok">Conectado con OpenRouter</string>
     <string name="connect_failed">No se pudo conectar con OpenRouter. Inténtalo de nuevo o pega una clave.</string>
+    <string name="key_replace" formatted="false">Sustituir</string>
+    <string name="or_info_button" formatted="false">¿Qué es OpenRouter? ¿Cuánto cuesta?</string>
+    <string name="or_info_title" formatted="false">OpenRouter y costes</string>
+    <string name="or_info_body" formatted="false">OpenRouter es un servicio que da acceso a muchos modelos de IA con una sola cuenta. Para el análisis con IA, FoodLog envía allí el texto o la foto de tu comida, y de allí pasa al proveedor del modelo.\n\nPagas directamente a OpenRouter solo lo que usas. FoodLog es gratis y no recibe ninguna parte.\n\nCon el modelo predeterminado, un análisis suele costar entre 0,1 y 0,3 céntimos de dólar, así que 1 USD alcanza para varios cientos. Los modelos más potentes cuestan varias veces más.\n\nAl conectar puedes fijar un límite de gasto. Deja la caducidad en “No expiration”.\n\nSin IA todo lo demás sigue funcionando: código de barras, búsqueda de productos y entrada manual.\n\nPrecios de enero de 2027.</string>
+    <string name="setup_title">Configurar la IA</string>
+    <string name="setup_text">Para estimar comidas a partir de texto o fotos, primero tienes que iniciar sesión en OpenRouter o crear allí una clave. Pagas solo lo que usas, normalmente mucho menos de 1 céntimo por comida. Todo lo demás funciona sin ello.</string>
+    <string name="setup_key">Introducir una clave</string>
+    <string name="setup_later">Más tarde</string>
+    <string name="setup_health_title">¿Conectar con Health Connect?</string>
+    <string name="setup_health_text">Si quieres, FoodLog puede guardar tus comidas en Health Connect y leer de allí las calorías quemadas, por ejemplo de un reloj inteligente. Es opcional y puedes cambiarlo después en los ajustes.</string>
+    <string name="setup_health_connect">Conectar</string>
 </resources>

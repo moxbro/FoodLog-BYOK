@@ -378,4 +378,15 @@
     <string name="connect_credits">Ajouter du crédit</string>
     <string name="connect_ok">Connecté à OpenRouter</string>
     <string name="connect_failed">La connexion à OpenRouter a échoué. Réessayez ou collez une clé.</string>
+    <string name="key_replace" formatted="false">Remplacer</string>
+    <string name="or_info_button" formatted="false">Qu’est-ce qu’OpenRouter ? Combien ça coûte ?</string>
+    <string name="or_info_title" formatted="false">OpenRouter et coûts</string>
+    <string name="or_info_body" formatted="false">OpenRouter est un service qui donne accès à de nombreux modèles d’IA avec un seul compte. Pour l’analyse par IA, FoodLog y envoie le texte ou la photo de ton repas, qui est transmis au fournisseur du modèle.\n\nTu paies directement OpenRouter, uniquement ce que tu consommes. FoodLog est gratuit et ne touche rien.\n\nAvec le modèle prédéfini, une analyse coûte en général environ 0,1 à 0,3 cent de dollar, donc 1 USD suffit pour quelques centaines. Les modèles plus puissants coûtent plusieurs fois plus.\n\nLors de la connexion, tu peux fixer une limite de dépense. Laisse l’expiration sur « No expiration ».\n\nSans IA, tout le reste fonctionne : code-barres, recherche de produits et saisie manuelle.\n\nPrix de janvier 2027.</string>
+    <string name="setup_title">Configurer l’IA</string>
+    <string name="setup_text">Pour estimer les repas à partir d’un texte ou d’une photo, tu dois d’abord te connecter à OpenRouter ou y créer une clé. Tu paies seulement ta consommation, en général bien moins d’1 centime par repas. Tout le reste fonctionne sans.</string>
+    <string name="setup_key">Saisir une clé</string>
+    <string name="setup_later">Plus tard</string>
+    <string name="setup_health_title">Connecter Health Connect ?</string>
+    <string name="setup_health_text">Si tu veux, FoodLog peut enregistrer tes repas dans Health Connect et y lire les calories dépensées, par exemple depuis une montre connectée. C’est facultatif et modifiable plus tard dans les réglages.</string>
+    <string name="setup_health_connect">Connecter</string>
 </resources>

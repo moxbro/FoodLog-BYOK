@@ -90,6 +90,10 @@ fun TodayScreen(
     onOpenActions: () -> Unit,
     viewModel: TodayViewModel = viewModel(factory = TodayViewModel.Factory),
 ) {
+    // One question at a time on the first start.
+    if (!de.mox.foodlog.ui.components.AiSetupDialog(onEnterKey = onOpenSettings)) {
+        de.mox.foodlog.ui.components.HealthSetupDialog()
+    }
     val settings by viewModel.settings.collectAsStateWithLifecycle()
     val hasApiKey by viewModel.hasApiKey.collectAsStateWithLifecycle()
     val aiEnabled = de.mox.foodlog.ui.LocalAiEnabled.current

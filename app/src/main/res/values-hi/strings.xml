@@ -376,4 +376,15 @@
     <string name="connect_credits">क्रेडिट जोड़ें</string>
     <string name="connect_ok">OpenRouter से कनेक्ट हो गया</string>
     <string name="connect_failed">OpenRouter से कनेक्ट नहीं हो सका। दोबारा कोशिश करें या कुंजी पेस्ट करें।</string>
+    <string name="key_replace" formatted="false">बदलें</string>
+    <string name="or_info_button" formatted="false">OpenRouter क्या है? इसका खर्च कितना है?</string>
+    <string name="or_info_title" formatted="false">OpenRouter और खर्च</string>
+    <string name="or_info_body" formatted="false">OpenRouter एक सेवा है जिससे एक ही खाते से कई AI मॉडल इस्तेमाल किए जा सकते हैं। AI विश्लेषण के लिए FoodLog आपके भोजन का टेक्स्ट या फ़ोटो वहाँ भेजता है, जहाँ से वह मॉडल प्रदाता तक जाता है।\n\nआप सीधे OpenRouter को सिर्फ़ अपने उपयोग का भुगतान करते हैं। FoodLog मुफ़्त है और कोई हिस्सा नहीं लेता।\n\nपहले से चुने मॉडल से एक विश्लेषण आम तौर पर लगभग 0.1 से 0.3 अमेरिकी सेंट का होता है, यानी 1 डॉलर कुछ सौ के लिए काफ़ी है। ज़्यादा शक्तिशाली मॉडल कई गुना महंगे हैं।\n\nकनेक्ट करते समय आप खर्च की सीमा तय कर सकते हैं। समाप्ति “No expiration” पर रहने दें।\n\nAI के बिना बाकी सब चलता है: बारकोड, उत्पाद खोज और हाथ से दर्ज करना।\n\nकीमतें जनवरी 2027 की।</string>
+    <string name="setup_title">AI सुविधाएँ सेट करें</string>
+    <string name="setup_text">टेक्स्ट या फ़ोटो से भोजन का अनुमान लगाने के लिए पहले OpenRouter में साइन इन करें या वहाँ एक key बनाएँ। भुगतान सिर्फ़ उपयोग का, आम तौर पर प्रति भोजन 1 सेंट से काफ़ी कम। बाकी सब इसके बिना भी चलता है।</string>
+    <string name="setup_key">खुद key डालें</string>
+    <string name="setup_later">बाद में</string>
+    <string name="setup_health_title">Health Connect से जोड़ें?</string>
+    <string name="setup_health_text">आप चाहें तो FoodLog आपका भोजन Health Connect में सहेज सकता है और वहाँ से खर्च हुई कैलोरी पढ़ सकता है, जैसे स्मार्टवॉच से। यह वैकल्पिक है और बाद में सेटिंग्स में बदला जा सकता है।</string>
+    <string name="setup_health_connect">जोड़ें</string>
 </resources>

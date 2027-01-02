@@ -380,4 +380,15 @@
     <string name="connect_credits">Пополнить баланс</string>
     <string name="connect_ok">OpenRouter подключён</string>
     <string name="connect_failed">Не удалось подключить OpenRouter. Повторите или вставьте ключ.</string>
+    <string name="key_replace" formatted="false">Заменить</string>
+    <string name="or_info_button" formatted="false">Что такое OpenRouter? Сколько это стоит?</string>
+    <string name="or_info_title" formatted="false">OpenRouter и расходы</string>
+    <string name="or_info_body" formatted="false">OpenRouter — это сервис, дающий доступ ко многим ИИ-моделям с одним аккаунтом. Для анализа FoodLog отправляет туда текст или фото блюда, откуда они передаются поставщику модели.\n\nВы платите напрямую OpenRouter только за использованное. FoodLog бесплатен и ничего не получает.\n\nС моделью по умолчанию один анализ обычно стоит около 0,1–0,3 цента США, то есть 1 $ хватает на несколько сотен. Более мощные модели стоят в несколько раз дороже.\n\nПри подключении можно задать лимит расходов. Оставьте срок действия «No expiration».\n\nБез ИИ всё остальное работает: штрихкод, поиск продуктов и ручной ввод.\n\nЦены на январь 2027 г.</string>
+    <string name="setup_title">Настройка ИИ</string>
+    <string name="setup_text">Чтобы ИИ оценивал блюда по тексту или фото, сначала войдите в OpenRouter или создайте там ключ. Вы платите только за использованное, обычно намного меньше 1 цента за блюдо. Всё остальное работает и без этого.</string>
+    <string name="setup_key">Ввести ключ вручную</string>
+    <string name="setup_later">Позже</string>
+    <string name="setup_health_title">Подключить Health Connect?</string>
+    <string name="setup_health_text">При желании FoodLog может сохранять приёмы пищи в Health Connect и читать оттуда расход калорий, например с умных часов. Это необязательно, изменить можно позже в настройках.</string>
+    <string name="setup_health_connect">Подключить</string>
 </resources>

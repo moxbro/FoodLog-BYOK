@@ -384,4 +384,15 @@
     <string name="connect_credits">إضافة رصيد</string>
     <string name="connect_ok">تم الاتصال بـ OpenRouter</string>
     <string name="connect_failed">تعذّر الاتصال بـ OpenRouter. حاول مجددًا أو الصق مفتاحًا.</string>
+    <string name="key_replace" formatted="false">استبدال</string>
+    <string name="or_info_button" formatted="false">ما هو OpenRouter؟ وكم يكلّف؟</string>
+    <string name="or_info_title" formatted="false">OpenRouter والتكاليف</string>
+    <string name="or_info_body" formatted="false">OpenRouter خدمة تتيح استخدام العديد من نماذج الذكاء الاصطناعي بحساب واحد. للتحليل يرسل FoodLog نص وجبتك أو صورتها إليها، ثم تُمرَّر إلى مزوّد النموذج.\n\nتدفع لـ OpenRouter مباشرة مقابل ما تستخدمه فقط. تطبيق FoodLog مجاني ولا يحصل على أي حصة.\n\nمع النموذج المحدد مسبقًا يكلّف التحليل الواحد عادةً نحو 0.1 إلى 0.3 سنت أمريكي، أي إن دولارًا واحدًا يكفي لبضع مئات. النماذج الأقوى أغلى بعدة أضعاف.\n\nعند الربط يمكنك تحديد حد للإنفاق. اترك الصلاحية على “No expiration”.\n\nمن دون الذكاء الاصطناعي يعمل كل شيء آخر: الباركود والبحث عن المنتجات والإدخال اليدوي.\n\nالأسعار حتى يناير 2027.</string>
+    <string name="setup_title">إعداد ميزات الذكاء الاصطناعي</string>
+    <string name="setup_text">لتقدير الوجبات من نص أو صورة، عليك أولاً تسجيل الدخول إلى OpenRouter أو إنشاء مفتاح هناك. تدفع مقابل ما تستخدمه فقط، وعادةً أقل بكثير من سنت واحد للوجبة. كل ما عدا ذلك يعمل من دونه.</string>
+    <string name="setup_key">إدخال مفتاح يدويًا</string>
+    <string name="setup_later">لاحقًا</string>
+    <string name="setup_health_title">الربط مع Health Connect؟</string>
+    <string name="setup_health_text">إن أردت، يمكن لـ FoodLog حفظ وجباتك في Health Connect وقراءة السعرات المحروقة منه، مثلًا من ساعة ذكية. هذا اختياري ويمكن تغييره لاحقًا من الإعدادات.</string>
+    <string name="setup_health_connect">ربط</string>
 </resources>
